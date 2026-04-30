@@ -1,0 +1,9 @@
+<h3>Students List</h3>
+
+@for(stu of studentService.studentsList; track stu){
+    <li>
+        {{stu}}
+
+        <button (click)="studentService.deleteStudent(stu)">Delete student</button>
+    </li>
+}
